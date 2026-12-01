@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --color-brand-blue: #2563eb;
+  --color-brand-pink: #ec4899;
+  --color-canvas: #f8fafc;
+  --color-line: #e2e8f0;
+}
+
+html,
+body {
+  height: 100%;
+  background: var(--color-canvas);
+  color: #0f172a;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar tipis & membulat */
+.berkas-scroll::-webkit-scrollbar { width: 10px; height: 10px; }
+.berkas-scroll::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 999px; border: 3px solid transparent; background-clip: content-box; }
+.berkas-scroll::-webkit-scrollbar-thumb:hover { background: #94a3b8; border: 3px solid transparent; background-clip: content-box; }
+.berkas-scroll::-webkit-scrollbar-track { background: transparent; }
+
+.brand-gradient { background-image: linear-gradient(90deg, #2563eb 0%, #ec4899 100%); }
+.brand-text { background-image: linear-gradient(90deg, #2563eb, #ec4899); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+input[type="range"] { accent-color: #2563eb; }
+
+@keyframes berkas-pop { from { opacity: 0; transform: translateY(6px) scale(.98); } to { opacity: 1; transform: none; } }
+.animate-pop { animation: berkas-pop .18s ease-out; }
+
+.ann-handle { width: 10px; height: 10px; border-radius: 3px; background: #fff; border: 2px solid #2563eb; position: absolute; }
