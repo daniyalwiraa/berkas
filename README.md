@@ -19,7 +19,7 @@ Dibangun dengan Next.js (App Router), TypeScript, Tailwind CSS v4, `pdf-lib`, `p
 
 ## Menjalankan di lokal
 
-Butuh **Node.js 20.9 atau lebih baru**.
+Butuh **Node.js 22** (minimal 20.9).
 
 ```bash
 npm install      # sekaligus menyalin worker pdf.js ke /public
